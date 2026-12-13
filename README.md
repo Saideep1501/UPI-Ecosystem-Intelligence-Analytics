@@ -28,13 +28,20 @@ This project analyses NPCI's monthly UPI application-wise statistics from **Janu
 5. Interactive dashboard development.
 6. Business insights and performance analysis.
 
+## Interactive Power BI Dashboard
+
+Explore the interactive dashboard through Power BI Service:
+
+**[View UPI Ecosystem Analytics Dashboard](https://app.powerbi.com/view?r=eyJrIjoiOThkZDc0MmMtNjc2ZC00YjdjLWJkN2QtYTFmMmQ1ZDE1MzllIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)**
+
+
 ## Dashboard Preview
 
 ### 1. UPI at a Glance
-![UPI Overview](screenshots/EcosystemLevel.png)
+![UPI Overview](screenshots/Ecosystem%20Level.png)
 
 ### 2. Application Analysis
-![Application Analysis](screenshots/ApplicationLevel.png)
+![Application Analysis](screenshots/Application%20Level.png)
 
 ## Key Metrics
 
